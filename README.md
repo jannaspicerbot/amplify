@@ -6,12 +6,11 @@ Sets of prompts that are trained for high quality deliverables, specific to the 
 
 ## Available Templates
 - [ ] Outcome Based Roadmap Ideas
-
 - [ ] PRD
-
-- [ ] Amazon-style 1-Pager
-
-- [ ] Amazon-style 6-Pager
+- [ ] 1-Pager (General)
+- [ ] 6-Pager (General)
+- [ ] Amazon 1-Pager
+- [ ] Amazon 6-Pager
 
 # Definitions of Templates
 ## outcome_based_roadmaps
@@ -36,11 +35,17 @@ Reference Sources used for building the PRD Guide:
 - [ ] https://www.atlassian.com/agile/product-management/requirements
 - [ ] https://www.perforce.com/blog/alm/how-write-product-requirements-document-prd
 
-## 1-Pager
-Template to create content for an Amazon-style One-Pager
+## 1-Pager (General)
+Template to create content for a general-purpose One-Pager document.
 
-## 6-Pager
-Template to create content for an Amazon-style Six-Pager summary
+## 6-Pager (General)
+Template to create content for a general-purpose Six-Pager document.
 
-Reference Sources for building the 1-Pager and 6 Pager Guide:
+## Amazon 1-Pager
+Template to create content for an Amazon-style One-Pager following Amazon's specific writing principles.
+
+## Amazon 6-Pager
+Template to create content for an Amazon-style Six-Pager following Amazon's specific narrative structure.
+
+Reference Sources for building the 1-Pager and 6-Pager Guides:
 - [ ] https://www.devpath.com/blog/one-pager-six-pager

@@ -9,7 +9,7 @@ Use this template to provide the essential information needed to generate a high
 ## Prompt Template
 
 ```
-Please generate a 1-pager using the Amazon 1-pager guide for the following:
+Please generate a 1-pager using the 1-pager guide for the following:
 
 **CORE IDEA:**
 [1 sentence describing your concept]
@@ -63,7 +63,7 @@ Please generate a 1-pager using the Amazon 1-pager guide for the following:
 ## Sample Minimal Prompt
 
 ```
-Please generate a 1-pager using the Amazon 1-pager guide for the following:
+Please generate a 1-pager using the 1-pager guide for the following:
 
 **CORE IDEA:**
 Launch a 2-week pilot program testing AI-powered customer support chatbot for common billing questions.
@@ -160,6 +160,6 @@ When you provide this streamlined information, the AI will automatically:
 - Format as executive-ready single page document
 - Add supporting details while staying within word limits
 - Create clear next steps and ownership
-- Maintain Amazon's narrative prose style
+- Maintain clear narrative prose style
 
 Your job is to provide the essential facts - the AI handles the professional presentation and document structure within the strict 1-page constraint.

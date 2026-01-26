@@ -1,4 +1,4 @@
-# Amazon 6-Pager Writing Guide
+# 6-Pager Writing Guide
 
 ## Instructions for AI Assistant
 
