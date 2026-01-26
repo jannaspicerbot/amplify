@@ -9,7 +9,7 @@ Use this template to provide the essential information needed to generate a high
 ## Prompt Template
 
 ```
-Please generate a 6-pager using the Amazon 6-pager guide for the following:
+Please generate a 6-pager using the 6-pager guide for the following:
 
 **CORE IDEA:**
 [1-2 sentences describing your product/feature/initiative concept]
@@ -75,7 +75,7 @@ Please generate a 6-pager using the Amazon 6-pager guide for the following:
 ## Sample Minimal Prompt
 
 ```
-Please generate a 6-pager using the Amazon 6-pager guide for the following:
+Please generate a 6-pager using the 6-pager guide for the following:
 
 **CORE IDEA:**
 A mobile app feature that uses AI to automatically categorize and organize customer receipts for expense reporting.
@@ -128,7 +128,7 @@ When you provide this information, the AI will automatically:
 - Add detailed implementation approach and technical considerations  
 - Include risk analysis and mitigation strategies
 - Generate alternative solutions you might have considered
-- Create proper Amazon narrative structure and flow
+- Create proper narrative structure and flow
 - Add realistic timelines, success metrics, and resource plans
 - Provide professional formatting and executive summary
 
