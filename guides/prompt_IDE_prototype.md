@@ -12,8 +12,6 @@
 3. The AI will read, break down, and generate the UI code as described.
 
 ## NOTES:
-- Lately, I've had the best results with Cursor.
-- As of mid-2025, GitHub Copilot Agent mode in VS Code does not have a recovery mode. If it gets stuck, you may need to abort your IDE and restart. 
 - Whatever toolset you use, it is important to frequently save, commit, and either push your local branch to your remote repo, or create additional local branches you can recover later if needed. Otherwise, you may find yourself spending extra time rebuilding earlier versions if your AI gets stuck and breaks something. It's much easier to just go back to previous working versions and try again.
 
 ### Prompt 
